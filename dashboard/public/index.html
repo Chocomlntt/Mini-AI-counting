@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>People Counting Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>People Counting Dashboard</h1>
+    <p class="subtitle">Live people count with smoothing</p>
+
+    <div class="stats">
+      <div class="card">
+        <h2>Current People</h2>
+        <p id="currentPeople" class="value">0</p>
+        <p class="card-note">Displayed value uses EMA smoothing</p>
+      </div>
+    </div>
+
+    <div class="chart-card">
+      <div class="chart-header">
+        <h2>People Count Trend</h2>
+        <p>Raw people count over time</p>
+      </div>
+      <canvas id="peopleChart"></canvas>
+    </div>
+
+    <div class="footer-card">
+      <p>Last Update: <span id="lastUpdate">-</span></p>
+      <p>Status: <span id="status">Waiting for data...</span></p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

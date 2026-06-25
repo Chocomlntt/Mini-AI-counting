@@ -1,0 +1,25 @@
+# ===== Python =====
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ===== Env / secrets =====
+.env
+
+# ===== Node =====
+dashboard/node_modules/
+node_modules/
+
+# ===== OS / Editor =====
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+
+# ===== Logs =====
+*.log
+
+# ===== Optional: model / large files =====
+# ถ้าไม่อยากอัปโมเดลขึ้น GitHub ให้เปิดบรรทัดนี้
+yolov8n.pt
