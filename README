@@ -1,0 +1,12 @@
+py -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+
+cd dashboard
+npm install
+cd ..
+
+copy .env.example .env
+
+node dashboard/server.js
+python -m app.main
